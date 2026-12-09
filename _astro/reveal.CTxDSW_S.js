@@ -1,0 +1,1 @@
+function e(){let e=document.querySelectorAll(`[data-reveal], [data-wipe]`);if(!(`IntersectionObserver`in window)){e.forEach(e=>e.classList.add(`is-in`));return}let t=new IntersectionObserver(e=>{for(let n of e)n.isIntersecting&&(n.target.classList.add(`is-in`),t.unobserve(n.target))},{rootMargin:`0px 0px -10% 0px`,threshold:.15});e.forEach(e=>t.observe(e))}export{e as t};
